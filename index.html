@@ -1,9 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
+    <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+</nav>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ruhama's Portfolio</title>
+    <img src="images/profile.jpg" alt="Profile Picture" class="profile-pic">
+    <p>
+    <a href="https://github.com/Ruhama-Chanyalew" target="_blank">
+        Visit My GitHub
+    </a>
+</p>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -13,7 +24,8 @@
         <p>Beginner Web Developer</p>
     </header>
 
-    <section>
+    <section id="about">
+        
         <h2>About Me</h2>
         <p>
     Hi! I'm Ruhama. I'm currently learning web development and
@@ -21,11 +33,15 @@
     become a professional software developer.
 </p>
     </section>
-<section>
+<section id="projects">
     <h2>Projects</h2>
-    <p>Portfolio Website (This Website)</p>
+
+    <div class="project-card">
+        <h3>Portfolio Website</h3>
+        <p>My first web development project.</p>
+    </div>
 </section>
-    <section>
+    <section id="skills">
         <h2>My Skills</h2>
         <ul>
             <li>HTML</li>
